@@ -28,7 +28,7 @@ export function About() {
             </h3>
             <div className="space-y-6 text-muted-foreground text-lg">
               <p>
-                En <strong>FG Reparación de Herramientas</strong> entendemos que tu herramienta es tu medio de vida. Un equipo detenido significa pérdida de tiempo y dinero, por eso nos enfocamos en brindar soluciones rápidas, efectivas y duraderas.
+                En <strong>Urcas Reparaciones</strong> entendemos que tu herramienta es tu medio de vida. Un equipo detenido significa pérdida de tiempo y dinero, por eso nos enfocamos en brindar soluciones rápidas, efectivas y duraderas.
               </p>
               <p>
                 Nuestro taller cuenta con técnicos altamente capacitados y equipamiento de precisión para diagnosticar y resolver fallas eléctricas y mecánicas en todas las marcas líderes del mercado. No somos cambia-piezas; somos reparadores de vocación.

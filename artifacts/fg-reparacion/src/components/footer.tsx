@@ -15,7 +15,7 @@ export function Footer() {
               </div>
               <div className="flex flex-col">
                 <span className="font-display font-black text-xl leading-none text-foreground tracking-tight">
-                  FG<span className="text-primary">.</span>
+                  Urcas<span className="text-primary">.</span>
                 </span>
                 <span className="text-[10px] text-muted-foreground font-semibold uppercase tracking-wider">
                   Reparaciones
@@ -89,7 +89,7 @@ export function Footer() {
         </div>
 
         <div className="pt-8 border-t border-border/30 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-muted-foreground">
-          <p>© {currentYear} FG Reparación de Herramientas. Todos los derechos reservados.</p>
+          <p>© {currentYear} Urcas Reparaciones. Todos los derechos reservados.</p>
           <div className="flex gap-4">
             <a href="#" className="hover:text-foreground transition-colors">Términos y Condiciones</a>
             <a href="#" className="hover:text-foreground transition-colors">Política de Privacidad</a>

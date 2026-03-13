@@ -38,7 +38,7 @@ export function Navbar() {
             </div>
             <div className="flex flex-col">
               <span className="font-display font-black text-xl leading-none text-foreground tracking-tight">
-                FG<span className="text-primary">.</span>
+                Urcas<span className="text-primary">.</span>
               </span>
               <span className="text-[10px] text-muted-foreground font-semibold uppercase tracking-wider">
                 Reparaciones
