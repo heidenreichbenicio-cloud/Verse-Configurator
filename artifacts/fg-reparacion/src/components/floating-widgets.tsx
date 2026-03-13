@@ -31,7 +31,7 @@ export function FloatingWidgets() {
 
       {/* WhatsApp Floating Button */}
       <a
-        href="https://wa.me/1234567890"
+        href="https://wa.me/2323636071"
         target="_blank"
         rel="noreferrer"
         className="w-14 h-14 rounded-full bg-[#25D366] shadow-[0_4px_14px_rgba(37,211,102,0.4)] flex items-center justify-center text-white hover:scale-110 hover:shadow-[0_6px_20px_rgba(37,211,102,0.6)] transition-all duration-300 animate-bounce"

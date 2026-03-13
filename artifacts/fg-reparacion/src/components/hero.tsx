@@ -6,9 +6,8 @@ export function Hero() {
     <section id="inicio" className="relative min-h-screen flex items-center pt-20 overflow-hidden">
       {/* Background Image & Overlay */}
       <div className="absolute inset-0 z-0">
-        {/* landing page hero workshop tools */}
         <img
-          src="https://images.unsplash.com/photo-1504148455328-c376907d081c?w=1920&q=80"
+          src="https://res.cloudinary.com/dbkef7ozy/image/upload/v1773364214/WhatsApp_Image_2026-03-12_at_9.47.00_PM_fhw84n.jpg"
           alt="Taller de reparación de herramientas"
           className="w-full h-full object-cover object-center"
         />
@@ -48,7 +47,7 @@ export function Hero() {
                 Solicitar diagnóstico
               </a>
               <a
-                href="https://wa.me/1234567890"
+                href="https://wa.me/2323636071"
                 target="_blank"
                 rel="noreferrer"
                 className="px-8 py-4 rounded-lg font-bold text-lg bg-transparent border-2 border-border text-foreground text-center hover:border-primary hover:bg-primary/5 transition-all duration-300"

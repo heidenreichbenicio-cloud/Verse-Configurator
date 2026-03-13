@@ -6,15 +6,12 @@ export function Gallery() {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   const images = [
-    "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
-    "https://images.unsplash.com/photo-1504148455328-c376907d081c?w=600&q=80",
-    "https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80",
-    "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&q=80",
-    "https://images.unsplash.com/photo-1607400201515-c2c41c07d307?w=600&q=80",
-    "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=600&q=80",
-    "https://images.unsplash.com/photo-1590534247854-e97d5e3feef6?w=600&q=80",
-    "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=600&q=80",
-    "https://images.unsplash.com/photo-1512428559087-560fa5ceab42?w=600&q=80"
+    "https://res.cloudinary.com/dbkef7ozy/image/upload/v1773363567/WhatsApp_Image_2026-03-12_at_9.45.16_PM_a00ud5.jpg",
+    "https://res.cloudinary.com/dbkef7ozy/image/upload/v1773363581/WhatsApp_Image_2026-03-12_at_9.45.19_PM_ycxwfk.jpg",
+    "https://res.cloudinary.com/dbkef7ozy/image/upload/v1773363592/WhatsApp_Image_2026-03-12_at_9.45.20_PM_zyb2wp.jpg",
+    "https://res.cloudinary.com/dbkef7ozy/image/upload/v1773363604/WhatsApp_Image_2026-03-12_at_9.45.22_PM_olqvof.jpg",
+    "https://res.cloudinary.com/dbkef7ozy/image/upload/v1773364007/WhatsApp_Image_2026-03-12_at_9.45.17_PM_v2zaed.jpg",
+    "https://res.cloudinary.com/dbkef7ozy/image/upload/v1773364021/WhatsApp_Image_2026-03-12_at_9.45.17_PM_1_uffp3u.jpg",
   ];
 
   return (
@@ -28,7 +25,7 @@ export function Gallery() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 auto-rows-[250px]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 auto-rows-[280px]">
           {images.map((src, idx) => (
             <motion.div
               key={idx}
@@ -37,14 +34,14 @@ export function Gallery() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: (idx % 3) * 0.1 }}
               className={`relative rounded-xl overflow-hidden cursor-pointer group ${
-                idx === 0 || idx === 3 ? "sm:col-span-2 sm:row-span-2" : ""
-              } ${idx === 4 ? "row-span-2" : ""}`}
+                idx === 0 ? "sm:col-span-2" : ""
+              }`}
               onClick={() => setSelectedImage(src)}
             >
               <img
                 src={src}
                 alt={`Trabajo en taller ${idx + 1}`}
-                className="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700"
+                className="w-full h-full object-cover group-hover:scale-110 transition-all duration-700"
               />
               <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
                 <div className="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-primary-foreground transform scale-50 group-hover:scale-100 transition-transform duration-300">
