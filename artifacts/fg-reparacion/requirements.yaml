@@ -1,0 +1,11 @@
+packages:
+  "framer-motion": "For high-quality scroll animations, fade-ins, and carousel effects"
+  "react-hook-form": "For robust contact form state management"
+  "@hookform/resolvers": "For Zod validation integration with react-hook-form"
+
+images: []
+
+notes:
+  - "The site is designed as a single-page scrolling application (SPA) with an industrial dark theme."
+  - "Contact form submission is mocked since there is no backend specified for it, but includes full validation and success states."
+  - "Uses framer-motion for viewport-triggered scroll animations to give it a premium feel."

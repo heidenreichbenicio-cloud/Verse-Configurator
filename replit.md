@@ -4,6 +4,19 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+## Artifacts
+
+### `artifacts/fg-reparacion` — FG Reparación de Herramientas (main website)
+- React + Vite SPA at `/`
+- Single-page website for a tool repair workshop
+- Sections: Navbar, Hero, About, Services, How It Works, Gallery, Testimonials, Contact Form, Footer
+- Design: industrial dark theme (#1C1C1C bg, #FFC107 yellow accent, #6B6B6B metallic gray)
+- Fonts: Montserrat (headings), Roboto (body) from Google Fonts
+- Animations: Framer Motion (scroll fade-ins, carousel, hover effects)
+- Contact form: react-hook-form + @hookform/resolvers + zod validation
+- Floating WhatsApp button + scroll-to-top
+- vercel.json configured for SPA routing
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces

@@ -1,0 +1,290 @@
+Al configurar el proyecto, crea siempre un archivo vercel.json en la raíz para asegurar el despliegue correcto de una SPA (Single Page Application) con Vite.
+El archivo debe tener exactamente esta configuración:
+framework: "vite"
+outputDirectory: "dist/public"
+rewrites: Una regla que redirija todas las rutas (source: "/(.*)") a /index.html para que el routing del lado del cliente funcione sin errores 404.
+No esperes a que falle el deploy, inclúyelo desde el principio. Crea un sitio web moderno, profesional y funcional para “FG Reparación de Herramientas”, un taller especializado en reparación y mantenimiento de herramientas eléctricas y maquinaria portátil, incluyendo agujereadoras, amoladoras, taladros, sierras y herramientas de construcción.
+
+El negocio se enfoca en reparaciones rápidas, diagnóstico profesional y repuestos de calidad, ayudando a profesionales y particulares a volver a trabajar lo antes posible.
+
+El objetivo del sitio es generar confianza, mostrar los servicios y facilitar que el cliente contacte rápidamente para reparar su herramienta.
+
+DISEÑO Y ESTÉTICA
+
+Paleta de colores industrial y profesional:
+
+Negro profundo (#1C1C1C)
+
+Amarillo industrial (#FFC107)
+
+Gris metálico (#6B6B6B)
+
+Blanco (#FFFFFF)
+
+Tipografía:
+
+Títulos: Sans-serif moderna tipo Montserrat o Poppins
+
+Texto: Sans-serif clara tipo Roboto o Open Sans
+
+Estilo visual:
+
+Diseño industrial y técnico
+
+Iconos de herramientas
+
+Fotografías reales de herramientas eléctricas y talleres (placeholders de Unsplash)
+
+Animaciones suaves al hacer scroll (fade-in)
+
+Espacios claros para facilitar la lectura
+
+HERO SECTION
+
+Imagen fullscreen de fondo mostrando un técnico reparando una herramienta eléctrica (taladro o amoladora).
+
+Overlay oscuro suave (40%) para mejorar la legibilidad.
+
+Título principal
+
+Reparamos tus herramientas para que vuelvas a trabajar
+
+Subtítulo
+
+Especialistas en reparación de taladros, amoladoras, sierras y herramientas eléctricas.
+
+Botones CTA
+
+Botón principal:
+
+Solicitar diagnóstico
+
+Botón secundario:
+
+Escribir por WhatsApp
+
+Debajo agregar indicadores de confianza:
+
+⚙ Reparación rápida
+🔧 Técnicos especializados
+🛠 Repuestos de calidad
+
+Indicador animado de scroll en la parte inferior.
+
+SOBRE NOSOTROS
+
+Layout en dos columnas.
+
+Columna izquierda:
+
+Breve historia del taller (2–3 párrafos).
+
+FG Reparación de Herramientas se especializa en el diagnóstico, mantenimiento y reparación de herramientas eléctricas utilizadas en construcción, carpintería y trabajos profesionales.
+
+Nuestro objetivo es ofrecer soluciones rápidas y confiables para que puedas seguir trabajando sin interrupciones.
+
+Misión:
+
+Brindar reparaciones profesionales y duraderas utilizando repuestos de calidad.
+
+Columna derecha:
+
+Imagen de técnico trabajando en herramientas.
+
+Agregar estadísticas con iconos:
+
+🔧 herramientas reparadas
+👨‍🔧 años de experiencia
+⚡ diagnósticos realizados
+⭐ clientes satisfechos
+
+SERVICIOS
+
+Grid de tarjetas con servicios principales.
+
+Reparación de Taladros y Agujereadoras
+
+Diagnóstico y reparación de fallas eléctricas o mecánicas.
+
+Reparación de Amoladoras
+
+Cambio de carbones, rodamientos y reparación de motor.
+
+Reparación de Sierras Eléctricas
+
+Solución de problemas de motor y sistemas de corte.
+
+Mantenimiento Preventivo
+
+Revisión completa para evitar futuras fallas.
+
+Cambio de Repuestos
+
+Instalación de piezas originales o compatibles de calidad.
+
+Diagnóstico Técnico
+
+Evaluación del problema antes de realizar la reparación.
+
+Botón debajo:
+
+Solicitar diagnóstico
+
+CÓMO FUNCIONA
+
+Explicar el proceso de reparación:
+
+1️⃣ Traes tu herramienta al taller
+2️⃣ Realizamos diagnóstico técnico
+3️⃣ Te informamos el presupuesto
+4️⃣ Reparamos y probamos la herramienta
+
+Iconos simples para cada paso.
+
+GALERÍA
+
+Grid de fotos tipo masonry.
+
+Fotos de:
+
+herramientas reparadas
+
+taller de reparación
+
+piezas y repuestos
+
+técnicos trabajando
+
+3 columnas en desktop, 1 columna en mobile.
+
+Hover con zoom suave.
+
+Lightbox para ver imágenes ampliadas.
+
+TESTIMONIOS
+
+Carousel automático con reseñas de clientes.
+
+Ejemplo:
+
+⭐⭐⭐⭐⭐
+“Llevé mi taladro que no funcionaba y lo arreglaron en un día. Excelente servicio.”
+
+Cada testimonial incluye:
+
+nombre del cliente
+
+calificación en estrellas
+
+foto opcional
+
+Botón:
+
+Ver más reseñas
+
+SOLICITAR REPARACIÓN
+
+Formulario destacado.
+
+Campos:
+
+Nombre
+
+Teléfono
+
+Tipo de herramienta
+
+Marca y modelo
+
+Descripción del problema
+
+Botón principal:
+
+Solicitar diagnóstico
+
+Mensaje después del envío:
+
+✔ Gracias por contactarnos. Nos comunicaremos contigo pronto.
+
+Alternativa:
+
+Botón WhatsApp directo.
+
+UBICACIÓN Y CONTACTO
+
+Mapa de Google Maps embebido.
+
+Información clara:
+
+📍 Dirección del taller
+📞 Teléfono
+📧 Email
+🕒 Horarios de atención
+
+Botones rápidos:
+
+Llamar ahora
+Escribir por WhatsApp
+
+FOOTER
+
+Fondo oscuro.
+
+Tres columnas:
+
+Logo y descripción
+
+Breve explicación del servicio.
+
+Links rápidos
+
+Inicio
+Servicios
+Reparaciones
+Contacto
+
+Contacto
+
+Teléfono
+Email
+WhatsApp
+
+Barra inferior:
+
+Copyright © 2026
+FG Reparación de Herramientas
+
+Diseñado por [tu nombre]
+
+CARACTERÍSTICAS TÉCNICAS
+
+Diseño 100% responsive
+
+Navbar fijo
+
+Smooth scroll
+
+Lazy loading en imágenes
+
+Animaciones suaves
+
+Formularios con validación
+
+Optimización SEO para búsquedas como:
+
+reparación de taladros
+arreglo de herramientas eléctricas
+reparar amoladora
+servicio técnico herramientas
+
+MOBILE
+
+Menú hamburguesa animado
+
+Botón flotante de WhatsApp
+
+Botón Llamar ahora
+
+Formulario optimizado para celular
+
+CTA grandes para tocar fácilmente

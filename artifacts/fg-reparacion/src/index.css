@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: 'Montserrat', sans-serif;
+  --font-sans: 'Roboto', sans-serif;
+
+  /* Industrial Dark Palette mapped to HSL */
+  --color-background: hsl(0 0% 11%); /* #1C1C1C */
+  --color-foreground: hsl(0 0% 100%); /* #FFFFFF */
+  
+  --color-primary: hsl(45 100% 51%); /* #FFC107 - Industrial Yellow */
+  --color-primary-foreground: hsl(0 0% 7%);
+  
+  --color-secondary: hsl(0 0% 42%); /* #6B6B6B - Metallic Gray */
+  --color-secondary-foreground: hsl(0 0% 100%);
+  
+  --color-card: hsl(0 0% 16%); /* #2A2A2A */
+  --color-card-foreground: hsl(0 0% 100%);
+  
+  --color-muted: hsl(0 0% 13%); /* #222222 */
+  --color-muted-foreground: hsl(0 0% 65%);
+  
+  --color-accent: hsl(45 100% 51%);
+  --color-accent-foreground: hsl(0 0% 7%);
+  
+  --color-destructive: hsl(0 84% 60%);
+  --color-destructive-foreground: hsl(0 0% 100%);
+  
+  --color-border: hsl(0 0% 25%);
+  --color-input: hsl(0 0% 20%);
+  --color-ring: hsl(45 100% 51%);
+
+  /* Custom Section Backgrounds */
+  --color-section-dark: hsl(0 0% 7%); /* #111111 */
+  --color-section-darker: hsl(0 0% 4%); /* even darker */
+}
+
+:root {
+  --background: 0 0% 11%;
+  --foreground: 0 0% 100%;
+  --primary: 45 100% 51%;
+  --primary-foreground: 0 0% 7%;
+  --secondary: 0 0% 42%;
+  --secondary-foreground: 0 0% 100%;
+  --card: 0 0% 16%;
+  --card-foreground: 0 0% 100%;
+  --muted: 0 0% 13%;
+  --muted-foreground: 0 0% 65%;
+  --accent: 45 100% 51%;
+  --accent-foreground: 0 0% 7%;
+  --border: 0 0% 25%;
+  --input: 0 0% 20%;
+  --ring: 45 100% 51%;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem; /* Account for fixed navbar */
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased font-sans selection:bg-primary selection:text-primary-foreground;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-border rounded-full border-2 border-background;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-primary;
+}
+
+/* Utilities for visual depth */
+.glass-nav {
+  @apply bg-background/80 backdrop-blur-md border-b border-border/50;
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+}
